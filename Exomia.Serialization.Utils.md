@@ -10,7 +10,6 @@ Static Methods
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `void` | EnsureCapacity(`Byte[]&` bytes, `Int32` offset, `Int32` appendLength) |  | 
 | `Boolean[]` | ReadArrayBoolean(`Byte[]&` bytes, `Int32` offset, `Int32&` byteSize) | reads a boolean value of the byte array from the given offset | 
 | `Boolean[]` | ReadArrayBoolean(`Byte*` src, `Int32` offset, `Int32&` byteSize) | reads a boolean value of the byte array from the given offset | 
 | `Char[]` | ReadArrayChar(`Byte[]&` bytes, `Int32` offset, `Int32&` byteSize) | reads a char value of the byte array from the given offset | 
@@ -81,7 +80,6 @@ Static Methods
 | `UInt32` | ReadUInt32(`Byte*` src, `Int32` offset) | reads a uint value of the byte array from the given offset | 
 | `UInt64` | ReadUInt64(`Byte[]&` bytes, `Int32` offset) | reads a ulong value of the byte array from the given offset | 
 | `UInt64` | ReadUInt64(`Byte*` src, `Int32` offset) | reads a ulong value of the byte array from the given offset | 
-| `void` | Resize(`Byte[]&` array, `Int32` newSize) |  | 
 | `Int32` | Write(`Byte[]&` bytes, `Int32` offset, `Decimal` value) | writes a boolean array into the byte array to the given offset | 
 | `Int32` | Write(`Byte[]&` bytes, `Int32` offset, `Guid` value) | writes a boolean array into the byte array to the given offset | 
 | `Int32` | Write(`Byte[]&` bytes, `Int32` offset, `TimeSpan` value) | writes a boolean array into the byte array to the given offset | 
