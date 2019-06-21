@@ -6,6 +6,13 @@ public class Exomia.Serialization.Hash.EHA
 
 ```
 
+Constructors
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `.ctor` | EHA(`Int64` seed) | Initializes a new instance of the [Exomia.Serialization.Hash.EHA](Exomia.Serialization.Hash#eha) class. | 
+
+
 Methods
 
 | Type | Name | Summary | 
