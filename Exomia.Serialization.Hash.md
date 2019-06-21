@@ -8,7 +8,7 @@ public class Exomia.Serialization.Hash.EHA
 
 ## Constructors
 
-<details><summary><code>.ctor</code> .ctor(<code>Int64</code> seed)</summary><h3>Summary:</h3><p>Initializes a new instance of the [Exomia.Serialization.Hash.EHA](Exomia.Serialization.Hash#eha) class.</p><h3>Parameter:</h3><p><ul><li><code>seed</code> - The seed.</li></ul></p><hr /></details>
+<details><summary><code>.ctor</code> EHA(<code>Int64</code> seed)</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.Serialization.Hash#eha">Exomia.Serialization.Hash.EHA</a> class.</p><h3>Parameter:</h3><p><ul><li><code>seed</code> - The seed.</li></ul></p><hr /></details>
 
 ___
 ## Methods
